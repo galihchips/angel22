@@ -14,8 +14,8 @@ export const MEET_DATE = "2027-01-01T00:00:00+07:00"; // ganti sesuai rencana
 export const DISTANCE_KM = 1724;
 
 // Ganti dengan Spotify embed URL kamu nanti
-export const SONG_EMBED_URL = "https://www.youtube.com/embed/3J-0MJIlLeA";
-export const SONG_TITLE = "Geeks - Officially missing you, too";
+export const SONG_EMBED_URL = "https://www.youtube.com/embed/kj7MaQZTxGw";
+export const SONG_TITLE = "Ardhito - I Can't Stop Loving You";
 
 export const TIMELINE: TimelineItem[] = [
   {

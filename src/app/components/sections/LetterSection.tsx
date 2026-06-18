@@ -20,11 +20,6 @@ export default function LetterSection() {
 
         <div className="relative bg-white rounded-2xl px-6 py-7 border border-[#f0ddd5]">
           <div className="absolute -top-4 right-5 text-3xl select-none">🌹</div>
-
-          <div className="flex gap-2 text-xl mb-5">
-            🎂 🎉 🫧 🎈
-          </div>
-
           <p className="text-xs text-[#9A7070] mb-4">June 19, 2026</p>
 
           <p className="text-xl font-semibold text-[#2d2020] mb-4">
@@ -44,6 +39,13 @@ export default function LetterSection() {
               worth it. Every single one.
             </p>
             <p>
+              I also want to say I'm sorry. These past few months I know
+              I haven't shown up the way I used to — falling asleep before
+              we could talk, not having the energy to game together, getting
+              caught up in work more than I'd like. You deserved more of my
+              time, and I'm carrying that with me.
+            </p>
+            <p>
               I hope this birthday feels as special as you are to me.
               And I hope 22 is the year we start counting down to
               something real.
@@ -57,18 +59,20 @@ export default function LetterSection() {
           <div className="border-t border-[#f0ddd5] pt-4">
             {SONG_EMBED_URL ? (
               <div className="mb-4">
-                <button
-                  onClick={() => setShowPlayer((v) => !v)}
-                  className="flex items-center gap-2 text-xs rounded-full px-3 py-2 transition-all active:scale-95 bg-pink/[0.08] border border-pink/25 text-pink"
-                >
-                  <span>{showPlayer ? "⏸" : "▶"}</span>
-                  <span>{showPlayer ? "Hide player" : `Play — ${SONG_TITLE}`}</span>
-                </button>
+                {!showPlayer && (
+                  <button
+                    onClick={() => setShowPlayer(true)}
+                    className="flex text-left items-center gap-2 text-xs rounded-full px-3 py-2 transition-all active:scale-95 bg-pink/[0.08] border border-pink/25 text-pink"
+                  >
+                    <span>▶</span>
+                    <span>{`Play — ${SONG_TITLE}`}</span>
+                  </button>
+                )}
 
                 {showPlayer && (
                   <div className="mt-3 rounded-xl overflow-hidden aspect-video">
                     <iframe
-                      src={SONG_EMBED_URL}
+                      src={`${SONG_EMBED_URL}?autoplay=1`}
                       width="100%"
                       height="100%"
                       allow="autoplay; encrypted-media; picture-in-picture"
